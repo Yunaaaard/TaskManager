@@ -1,3 +1,5 @@
+import 'dart:io' show Platform;
+
 import 'package:flutter/foundation.dart' show debugPrint, kIsWeb;
 import 'package:sqflite/sqflite.dart';
 import 'package:path/path.dart';
@@ -38,7 +40,7 @@ class DatabaseHelper {
     final path = join(dbPath, 'task_manager.db');
 
     // Print the database path so you can find it for DB Browser
-    debugPrint('📂 Database path: $path');
+    debugPrint('Database path: $path');
 
     return await openDatabase(
       path,
